@@ -1,0 +1,4 @@
+The files in this section are not a representation of all the exercises within Helsinki MOOC for Python for 2026.
+They are simply a practise board/ reference for the things that felt difficult in the moment.
+Most exercises were easy and didnt require additional practise beyond what the exercises provided.
+This will be mostly true for all the parts following Part1 
